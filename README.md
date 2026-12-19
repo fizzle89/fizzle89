@@ -20,7 +20,7 @@ Smaller tools and the rest of the list, each with its real state: [fizzle89.gith
 ## Credentials
 
 - Cisco Networking Academy, **Introduction to Cybersecurity**, issued through Credly, 19 December 2026. [Verify the badge](https://www.credly.com/badges/cbcdb1cc-9e53-4459-8f9f-eb33170e1bd3) or see the [public profile](https://www.credly.com/users/fuseini-mohammed.3517abfc).
-- Cisco Networking Academy, **Networking Basics**, in progress. Module notes go up before each assessment, not after: [fizzle89.github.io/study](https://fizzle89.github.io/study/).
+- Cisco Networking Academy, **Networking Basics**, in progress. Module notes go up before each assessment; the first Cisco course was written up after it, so those notes read as revision: [fizzle89.github.io/study](https://fizzle89.github.io/study/).
 
 Nothing appears here until it is passed, and every credential has a link that verifies in a browser with no account.
 
